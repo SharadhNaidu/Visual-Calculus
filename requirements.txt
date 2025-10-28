@@ -1,0 +1,4 @@
+sympy==1.14.0
+matplotlib==3.10.7
+numpy==2.3.4
+antlr4-python3-runtime==4.11
