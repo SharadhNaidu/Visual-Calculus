@@ -324,6 +324,5 @@ Interested in implementing a feature?
 
 ---
 
-**Last Updated**: January 2026  
 **Status**: Proposal Phase  
 **Maintainer**: Visual Calculus Team
